@@ -1,0 +1,702 @@
+Scanned 6 components: 77 findings
+  P0 fix now     1
+  P1 fix soon    5
+  P2 plan       46
+  P3 monitor    25
+1 finding(s) have incomplete intel (shown as - or ? above)
+
+Tier  Package        Version  Advisory         CVSS  EPSS   KEV  Fix      Dep
+----  -------------  -------  ---------------  ----  -----  ---  -------  -------
+P0    pillow         9.5.0    CVE-2023-4863    8.8   1.000  YES  10.0.1   unknown
+P1    pyyaml         5.3      CVE-2020-14343   9.8   0.062  no   5.4      unknown
+P1    pyyaml         5.3      CVE-2020-1747    9.8   0.047  no   5.3.1    unknown
+P1    pillow         9.5.0    CVE-2026-112403  9.8   0.017  no   13.0.0   unknown
+P1    pillow         9.5.0    CVE-2026-112900  ~9.5  0.013  no   13.0.0   unknown
+P1    pillow         9.5.0    CVE-2026-112393  ~9.5  0.010  no   13.0.0   unknown
+P2    requests       2.19.0   CVE-2018-18074   7.5   0.069  no   2.20.0   unknown
+P2    urllib3        1.24.1   CVE-2026-21441   7.5   0.029  no   2.6.3    unknown
+P2    urllib3        1.24.1   CVE-2019-11324   7.5   0.029  no   1.24.2   unknown
+P2    pillow         9.5.0    CVE-2023-50447   8.1   0.017  no   10.2.0   unknown
+P2    requests       2.19.0   CVE-2023-32681   6.1   0.030  no   2.31.0   unknown
+P2    urllib3        1.24.1   CVE-2020-26137   6.5   0.023  no   1.25.9   unknown
+P2    urllib3        1.24.1   CVE-2023-43804   8.1   0.014  no   1.26.17  unknown
+P2    pillow         9.5.0    CVE-2023-44271   7.5   0.014  no   10.0.0   unknown
+P2    urllib3        1.24.1   CVE-2019-11236   6.1   0.021  no   1.24.3   unknown
+P2    pillow         9.5.0    CVE-2026-112398  9.8   0.007  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-112902  9.1   0.006  no   13.0.0   unknown
+P2    urllib3        1.24.1   CVE-2025-66471   ~8.0  0.007  no   2.6.0    unknown
+P2    urllib3        1.24.1   CVE-2025-66418   ~8.0  0.007  no   2.6.0    unknown
+P2    pillow         9.5.0    CVE-2026-112394  8.2   0.006  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-96640   ~8.0  0.006  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-112404  ~8.0  0.006  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-112400  ~8.0  0.006  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-112894  ~8.0  0.006  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-112895  ~8.0  0.006  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-112390  ~8.0  0.006  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-112399  ~8.0  0.006  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-112406  ~8.0  0.006  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-112402  7.5   0.006  no   13.0.0   unknown
+P2    requests       2.19.0   CVE-2024-47081   5.3   0.010  no   2.32.4   unknown
+P2    pillow         9.5.0    CVE-2026-112892  ~8.0  0.005  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-96778   ~8.0  0.005  no   13.0.0   unknown
+P2    urllib3        1.24.1   CVE-2024-37891   4.4   0.011  no   1.26.19  unknown
+P2    pillow         9.5.0    CVE-2026-112392  7.5   0.005  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-112397  7.5   0.005  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-112897  ~8.0  0.005  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-112901  7.5   0.005  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-128067  ~8.0  0.005  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-54058   ~8.0  0.005  no   12.3.0   unknown
+P2    pillow         9.5.0    CVE-2026-55379   7.5   0.005  no   12.3.0   unknown
+P2    pillow         9.5.0    CVE-2026-55380   7.5   0.005  no   12.3.0   unknown
+P2    pillow         9.5.0    CVE-2026-59197   8.2   0.004  no   12.3.0   unknown
+P2    pillow         9.5.0    CVE-2026-96644   8.1   0.004  no   13.0.0   unknown
+P2    urllib3        1.24.1   CVE-2026-97689   ~8.0  0.004  no   2.8.0    unknown
+P2    pillow         9.5.0    CVE-2026-112896  7.1   0.005  no   13.0.0   unknown
+P2    pillow         9.5.0    CVE-2026-54060   7.5   0.004  no   12.3.0   unknown
+P2    pillow         9.5.0    CVE-2026-59204   ~8.0  0.004  no   12.3.0   unknown
+P2    pillow         9.5.0    CVE-2026-54059   7.5   0.004  no   12.3.0   unknown
+P2    pillow         9.5.0    CVE-2026-59199   7.5   0.004  no   12.3.0   unknown
+P2    pillow         9.5.0    CVE-2026-59205   7.5   0.004  no   12.3.0   unknown
+P2    pillow         9.5.0    CVE-2026-59200   7.5   0.004  no   12.3.0   unknown
+P2    pillow         9.5.0    PYSEC-2023-175   -     -      ?    10.0.1   unknown
+P3    pillow         9.5.0    CVE-2024-28219   6.7   0.010  no   10.3.0   unknown
+P3    urllib3        1.24.1   CVE-2018-25091   6.1   0.006  no   1.24.2   unknown
+P3    pillow         9.5.0    CVE-2026-112401  ~5.5  0.006  no   13.0.0   unknown
+P3    pillow         9.5.0    CVE-2026-112395  6.5   0.005  no   13.0.0   unknown
+P3    pillow         9.5.0    CVE-2026-112391  ~5.5  0.006  no   13.0.0   unknown
+P3    pillow         9.5.0    CVE-2026-112891  ~5.5  0.005  no   13.0.0   unknown
+P3    pillow         9.5.0    CVE-2026-112899  ~5.5  0.005  no   13.0.0   unknown
+P3    pillow         9.5.0    CVE-2026-128066  ~5.5  0.005  no   13.0.0   unknown
+P3    urllib3        1.24.1   CVE-2025-50181   5.3   0.005  no   2.5.0    unknown
+P3    pillow         9.5.0    CVE-2026-96642   6.5   0.004  no   13.0.0   unknown
+P3    pillow         9.5.0    CVE-2026-112898  ~5.5  0.005  no   13.0.0   unknown
+P3    urllib3        1.24.1   CVE-2023-45803   4.2   0.006  no   1.26.18  unknown
+P3    pillow         9.5.0    CVE-2026-96637   6.5   0.004  no   13.0.0   unknown
+P3    pillow         9.5.0    CVE-2026-96638   6.5   0.004  no   13.0.0   unknown
+P3    pillow         9.5.0    CVE-2026-96641   6.5   0.004  no   13.0.0   unknown
+P3    pillow         9.5.0    CVE-2026-96636   6.5   0.004  no   13.0.0   unknown
+P3    urllib3        1.24.1   CVE-2026-44431   5.3   0.004  no   2.7.0    unknown
+P3    pillow         9.5.0    CVE-2026-59198   6.5   0.003  no   12.3.0   unknown
+P3    requests       2.19.0   CVE-2024-35195   5.6   0.003  no   2.32.0   unknown
+P3    python-dotenv  0.17.1   CVE-2026-28684   6.6   0.003  no   1.2.2    unknown
+P3    requests       2.19.0   CVE-2026-25645   5.5   0.003  no   2.33.0   unknown
+P3    pytest         6.2.4    CVE-2025-71176   6.8   0.002  no   9.0.3    unknown
+P3    pillow         9.5.0    CVE-2026-42310   5.5   0.002  no   12.2.0   unknown
+P3    pillow         9.5.0    CVE-2026-55798   4.5   0.002  no   12.3.0   unknown
+P3    pillow         9.5.0    CVE-2026-42308   5.5   0.001  no   12.2.0   unknown
+
+(R) known ransomware use   ~ approximate CVSS from severity label   ? unknown
+
+[P0] pillow 9.5.0  CVE-2023-4863  libwebp: OOB write in BuildHuffmanTable
+    - P0 (Fix now): listed in CISA's Known Exploited Vulnerabilities catalog
+    - CISA KEV: added 2023-09-13, federal due date 2023-10-04
+    - EPSS 100.0% estimated chance of exploitation in the next 30 days (higher than 99% of scored CVEs)
+    - Severity 8.8 from CVSS v3.1 base score
+    - Also published as A-299477569, ASB-A-299477569, PYSEC-2026-1794, RUSTSEC-2023-0060, RUSTSEC-2023-0061
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P1] pyyaml 5.3  CVE-2020-14343  Improper Input Validation in PyYAML
+    - P1 (Fix soon): critical severity (CVSS 9.8) and EPSS at or above 0.01
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 6.2% estimated chance of exploitation in the next 30 days (higher than 93% of scored CVEs)
+    - Severity 9.8 from CVSS v3.1 base score
+    - Also published as PYSEC-2021-142
+    - pyyaml is a direct-or-transitive (unknown) dependency
+
+[P1] pyyaml 5.3  CVE-2020-1747  Improper Input Validation in PyYAML
+    - P1 (Fix soon): critical severity (CVSS 9.8) and EPSS at or above 0.01
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 4.7% estimated chance of exploitation in the next 30 days (higher than 91% of scored CVEs)
+    - Severity 9.8 from CVSS v3.1 base score
+    - Also published as PYSEC-2020-96
+    - pyyaml is a direct-or-transitive (unknown) dependency
+
+[P1] pillow 9.5.0  CVE-2026-112403  Pillow: Heap buffer overflow in ImagingJpegDecode
+    - P1 (Fix soon): critical severity (CVSS 9.8) and EPSS at or above 0.01
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 1.7% estimated chance of exploitation in the next 30 days (higher than 78% of scored CVEs)
+    - Severity 9.8 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-112403, PYSEC-2026-4332
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P1] pillow 9.5.0  CVE-2026-112900  Pillow: Argument Injection in Ghostscript call, potentially leading...
+    - P1 (Fix soon): critical severity (CVSS 9.5) and EPSS at or above 0.01
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 1.3% estimated chance of exploitation in the next 30 days (higher than 71% of scored CVEs)
+    - Severity 9.5 from advisory severity label 'CRITICAL' (approximate)
+    - Also published as BIT-pillow-2026-112900
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P1] pillow 9.5.0  CVE-2026-112393  Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to ...
+    - P1 (Fix soon): critical severity (CVSS 9.5) and EPSS at or above 0.01
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 1.0% estimated chance of exploitation in the next 30 days (higher than 64% of scored CVEs)
+    - Severity 9.5 from advisory severity label 'CRITICAL' (approximate)
+    - Also published as BIT-pillow-2026-112393
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] requests 2.19.0  CVE-2018-18074  Insufficiently Protected Credentials in Requests
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 6.9% estimated chance of exploitation in the next 30 days (higher than 94% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as PYSEC-2018-28
+    - requests is a direct-or-transitive (unknown) dependency
+
+[P2] urllib3 1.24.1  CVE-2026-21441  Decompression-bomb safeguards bypassed when following HTTP redirect...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 2.9% estimated chance of exploitation in the next 30 days (higher than 87% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as PYSEC-2026-1996
+    - urllib3 is a direct-or-transitive (unknown) dependency
+
+[P2] urllib3 1.24.1  CVE-2019-11324  Improper Certificate Validation in urllib3
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 2.9% estimated chance of exploitation in the next 30 days (higher than 87% of scored CVEs)
+    - Severity 7.5 from CVSS v3.0 base score
+    - Also published as PYSEC-2019-133
+    - urllib3 is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2023-50447  Arbitrary Code Execution in Pillow
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 1.7% estimated chance of exploitation in the next 30 days (higher than 77% of scored CVEs)
+    - Severity 8.1 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2023-50447, PYSEC-2026-457
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] requests 2.19.0  CVE-2023-32681  Unintended leak of Proxy-Authorization header in requests
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 3.0% estimated chance of exploitation in the next 30 days (higher than 87% of scored CVEs)
+    - Severity 6.1 from CVSS v3.1 base score
+    - Also published as PYSEC-2023-74
+    - requests is a direct-or-transitive (unknown) dependency
+
+[P2] urllib3 1.24.1  CVE-2020-26137  CRLF injection in urllib3
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 2.3% estimated chance of exploitation in the next 30 days (higher than 83% of scored CVEs)
+    - Severity 6.5 from CVSS v3.1 base score
+    - Also published as PYSEC-2020-148
+    - urllib3 is a direct-or-transitive (unknown) dependency
+
+[P2] urllib3 1.24.1  CVE-2023-43804  `Cookie` HTTP header isn't stripped on cross-origin redirects
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 1.4% estimated chance of exploitation in the next 30 days (higher than 72% of scored CVEs)
+    - Severity 8.1 from CVSS v3.1 base score
+    - Also published as PYSEC-2023-192
+    - urllib3 is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2023-44271  Pillow Denial of Service vulnerability
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 1.4% estimated chance of exploitation in the next 30 days (higher than 72% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2023-44271, PYSEC-2023-227
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] urllib3 1.24.1  CVE-2019-11236  Improper Neutralization of CRLF Sequences in urllib3 library for Py...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 2.1% estimated chance of exploitation in the next 30 days (higher than 81% of scored CVEs)
+    - Severity 6.1 from CVSS v3.0 base score
+    - Also published as PYSEC-2019-132
+    - urllib3 is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112398  Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads ...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.7% estimated chance of exploitation in the next 30 days (higher than 54% of scored CVEs)
+    - Severity 9.8 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-112398, PYSEC-2026-4330
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112902   Pillow: Memory disclosure and segfault in libtiff encoder via craf...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 51% of scored CVEs)
+    - Severity 9.1 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-112902, PYSEC-2026-4363
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] urllib3 1.24.1  CVE-2025-66471  urllib3 streaming API improperly handles highly compressed data
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.7% estimated chance of exploitation in the next 30 days (higher than 55% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as PYSEC-2026-1994
+    - urllib3 is a direct-or-transitive (unknown) dependency
+
+[P2] urllib3 1.24.1  CVE-2025-66418  urllib3 allows an unbounded number of links in the decompression chain
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.7% estimated chance of exploitation in the next 30 days (higher than 55% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as PYSEC-2026-1998
+    - urllib3 is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112394  Pillow: P;2L and P;4L decoders may read 1 to 3 bytes past the passe...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 50% of scored CVEs)
+    - Severity 8.2 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-112394, PYSEC-2026-4327
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-96640  Pillow PDF append accepts malformed shared page-tree DAG causing re...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 50% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-96640
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112404  Pillow: OOB read in TiffDecode.c tile and RGBA paths leaks heap mem...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 50% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-112404
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112400  Pillow: GIF seek keeps rejected size after DecompressionBombError, ...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 49% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-112400
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112894  Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 49% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-112894
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112895  Pillow: Unbounded recursion parsing a PDF page tree or trailer chai...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 49% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-112895
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112390  Pillow: Infinite loop in MIC n_frames when the embedded TIFF
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 49% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-112390
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112399  Pillow: APNG background disposal allocates full canvas before decom...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 48% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-112399
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112406  Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Paren...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 48% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-112406
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112402  Pillow: Double free in ImagingScaleAffine on calloc failure via Ima...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 49% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-112402, PYSEC-2026-4331
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] requests 2.19.0  CVE-2024-47081  Requests vulnerable to .netrc credentials leak via malicious URLs
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 1.0% estimated chance of exploitation in the next 30 days (higher than 64% of scored CVEs)
+    - Severity 5.3 from CVSS v3.1 base score
+    - Also published as PYSEC-2026-1872
+    - requests is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112892  Pillow: MSP RLE decoder expands a tiny file into unbounded memory
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 44% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-112892
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-96778  Pillow: Heap buffer overflow writing JPEG comment after ICC profile...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 43% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-96778
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] urllib3 1.24.1  CVE-2024-37891  urllib3's Proxy-Authorization request header isn't stripped during ...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 1.1% estimated chance of exploitation in the next 30 days (higher than 67% of scored CVEs)
+    - Severity 4.4 from CVSS v3.1 base score
+    - Also published as PYSEC-2026-1995
+    - urllib3 is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112392  Pillow: NULL dereference in ImagingExpand via rank filters on zero-...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 46% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-112392, PYSEC-2026-4326
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112397  Pillow: Out-of-bounds access in _imagingmorph on a zero-width image
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 46% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-112397, PYSEC-2026-4329
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112897  Pillow: TiffDecode returns uninitialized memory as pixels for short...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 42% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-112897
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112901  Pillow: ReDoS in XbmImagePlugin: 512-byte file stalls Image.open() ...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 46% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-112901, PYSEC-2026-4335
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-128067  Pillow: Heap buffer overflow saving TIFF with libtiff when tags ove...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 42% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-128067
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-54058  Pillow: Out-of-bounds read via attacker-controlled row stride on Pi...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 42% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-54058, PYSEC-2026-3493
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-55379  Pillow `BdfFontFile`: `Image.new()` called without `_decompression_...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 45% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-55379, PYSEC-2026-2255
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-55380  Pillow `GdImageFile._open()`: image dimensions accepted without `_d...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 45% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-55380, PYSEC-2026-2256
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-59197  Pillow: Heap out-of-bounds write in `ImageFilter.RankFilter` via in...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 40% of scored CVEs)
+    - Severity 8.2 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-59197, PYSEC-2026-3454
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-96644  Pillow: Heap over-read in WMF/EMF rendering via 16-bit dimension tr...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 39% of scored CVEs)
+    - Severity 8.1 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-96644, PYSEC-2026-4343
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] urllib3 1.24.1  CVE-2026-97689  urllib3: HTTPResponse.stream()/read_chunked() buffers an unbounded ...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 40% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as PYSEC-2026-4177
+    - urllib3 is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-112896  Pillow: TIFF encoder ColorMap plane-size mismatch causes a heap out...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 42% of scored CVEs)
+    - Severity 7.1 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-112896, PYSEC-2026-4334
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-54060  Pillow: `FontFile.compile()`: `Image.new()` called without `_decomp...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 38% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-54060, PYSEC-2026-2254
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-59204  Pillow JPEG2000 tiled decode retains a growing scratch buffer and c...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 34% of scored CVEs)
+    - Severity 8.0 from advisory severity label 'HIGH' (approximate)
+    - Also published as BIT-pillow-2026-59204, PYSEC-2026-3496
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-54059  Pillow `PcfFontFile._load_bitmaps()`: `Image.frombytes()` called wi...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 37% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-54059, PYSEC-2026-2253
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-59199  Pillow: Heap out-of-bounds write `Image.paste()` / `Image.crop()` v...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 34% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-59199, PYSEC-2026-3451
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-59205  Pillow: Controlled heap out-of-bounds write in Pillow `ImageCmsTran...
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 34% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-59205, PYSEC-2026-3453
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  CVE-2026-59200  Pillow: Decompression Bomb DoS via PdfParser.PdfStream.decode()
+    - P2 (Plan): high severity or non-trivial exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 34% of scored CVEs)
+    - Severity 7.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-59200, PYSEC-2026-3495
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P2] pillow 9.5.0  PYSEC-2023-175
+    - P2 (Plan): no severity or exploit data available; review manually
+    - No CVE id, so KEV and EPSS cannot be checked
+    - No severity data in the advisory
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2024-28219  Pillow buffer overflow vulnerability
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 1.0% estimated chance of exploitation in the next 30 days (higher than 63% of scored CVEs)
+    - Severity 6.7 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2024-28219, PYSEC-2026-1793
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] urllib3 1.24.1  CVE-2018-25091  Authorization Header forwarded on redirect
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 49% of scored CVEs)
+    - Severity 6.1 from CVSS v3.1 base score
+    - Also published as PYSEC-2023-207
+    - urllib3 is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-112401  Pillow: Quadratic GIF comment concatenation allows DoS in Image.open()
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 52% of scored CVEs)
+    - Severity 5.5 from advisory severity label 'MODERATE' (approximate)
+    - Also published as BIT-pillow-2026-112401
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-112395  Pillow tiled-TIFF decoder reads past tile buffer in copy4 (Unpack.c...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 45% of scored CVEs)
+    - Severity 6.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-112395
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-112391  Pillow: PdfParser can recurse without limit in get_value() and line...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 49% of scored CVEs)
+    - Severity 5.5 from advisory severity label 'MODERATE' (approximate)
+    - Also published as BIT-pillow-2026-112391
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-112891  Pillow: Quadratic GIF comment copying during save
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 47% of scored CVEs)
+    - Severity 5.5 from advisory severity label 'MODERATE' (approximate)
+    - Also published as BIT-pillow-2026-112891
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-112899  Pillow: EPS load(scale) lets Ghostscript render past the decompress...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 44% of scored CVEs)
+    - Severity 5.5 from advisory severity label 'MODERATE' (approximate)
+    - Also published as BIT-pillow-2026-112899
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-128066  Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 43% of scored CVEs)
+    - Severity 5.5 from advisory severity label 'MODERATE' (approximate)
+    - Also published as BIT-pillow-2026-128066
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] urllib3 1.24.1  CVE-2025-50181  urllib3 redirects are not disabled when retries are disabled on Poo...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 44% of scored CVEs)
+    - Severity 5.3 from CVSS v3.1 base score
+    - Also published as PYSEC-2026-1999
+    - urllib3 is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-96642  Pillow: TarIO negative size field causes infinite CPU-spin loop
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 35% of scored CVEs)
+    - Severity 6.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-96642, PYSEC-2026-4341
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-112898  Pillow: Image.quantize() with empty palette leaks uninitialized sta...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.5% estimated chance of exploitation in the next 30 days (higher than 41% of scored CVEs)
+    - Severity 5.5 from advisory severity label 'MODERATE' (approximate)
+    - Also published as BIT-pillow-2026-112898
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] urllib3 1.24.1  CVE-2023-45803  urllib3's request body not stripped after redirect from 303 status ...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.6% estimated chance of exploitation in the next 30 days (higher than 49% of scored CVEs)
+    - Severity 4.2 from CVSS v3.1 base score
+    - Also published as PYSEC-2023-212
+    - urllib3 is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-96637  Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek()...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 33% of scored CVEs)
+    - Severity 6.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-96637, PYSEC-2026-4338
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-96638  Pillow: BMP RLE decoder memory-amplification DoS via unbounded delt...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 32% of scored CVEs)
+    - Severity 6.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-96638
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-96641  Pillow: Reachable undefined behavior in native integer operations, ...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 32% of scored CVEs)
+    - Severity 6.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-96641, PYSEC-2026-4340
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-96636  Pillow: Decompression-bomb protection bypass via multi-frame seek()...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 32% of scored CVEs)
+    - Severity 6.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-96636, PYSEC-2026-4337
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] urllib3 1.24.1  CVE-2026-44431  urllib3: Sensitive headers forwarded across origins in proxied low-...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.4% estimated chance of exploitation in the next 30 days (higher than 35% of scored CVEs)
+    - Severity 5.3 from CVSS v3.1 base score
+    - Also published as PYSEC-2026-141
+    - urllib3 is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-59198  Pillow TGA RLE encoder can serialize up to ~57 KB of adjacent heap ...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.3% estimated chance of exploitation in the next 30 days (higher than 26% of scored CVEs)
+    - Severity 6.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-59198, PYSEC-2026-3494
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] requests 2.19.0  CVE-2024-35195  Requests `Session` object does not verify requests after making fir...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.3% estimated chance of exploitation in the next 30 days (higher than 29% of scored CVEs)
+    - Severity 5.6 from CVSS v3.1 base score
+    - Also published as PYSEC-2026-1873
+    - requests is a direct-or-transitive (unknown) dependency
+
+[P3] python-dotenv 0.17.1  CVE-2026-28684  python-dotenv: Symlink following in set_key allows arbitrary file o...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.3% estimated chance of exploitation in the next 30 days (higher than 19% of scored CVEs)
+    - Severity 6.6 from CVSS v3.1 base score
+    - Also published as PYSEC-2026-2270
+    - python-dotenv is a direct-or-transitive (unknown) dependency
+
+[P3] requests 2.19.0  CVE-2026-25645  Requests has Insecure Temp File Reuse in its extract_zipped_paths()...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.3% estimated chance of exploitation in the next 30 days (higher than 25% of scored CVEs)
+    - Severity 5.5 from CVSS v3.1 base score
+    - Also published as PYSEC-2026-2275
+    - requests is a direct-or-transitive (unknown) dependency
+
+[P3] pytest 6.2.4  CVE-2025-71176  pytest has vulnerable tmpdir handling
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.2% estimated chance of exploitation in the next 30 days (higher than 4% of scored CVEs)
+    - Severity 6.8 from CVSS v3.1 base score
+    - Also published as PYSEC-2026-1845
+    - pytest is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-42310  Pillow has a PDF Parsing Trailer Infinite Loop (DoS)
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.2% estimated chance of exploitation in the next 30 days (higher than 6% of scored CVEs)
+    - Severity 5.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-42310, PYSEC-2026-2874
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-55798  Pillow: WindowsViewer.get_command() OS command injection via unesca...
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.2% estimated chance of exploitation in the next 30 days (higher than 9% of scored CVEs)
+    - Severity 4.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-55798, PYSEC-2026-2257
+    - pillow is a direct-or-transitive (unknown) dependency
+
+[P3] pillow 9.5.0  CVE-2026-42308  Pillow has an integer overflow when processing fonts
+    - P3 (Monitor): low severity and low exploit likelihood
+    - Not in CISA KEV (no confirmed exploitation catalogued)
+    - EPSS 0.1% estimated chance of exploitation in the next 30 days (higher than 1% of scored CVEs)
+    - Severity 5.5 from CVSS v3.1 base score
+    - Also published as BIT-pillow-2026-42308, PYSEC-2026-165
+    - pillow is a direct-or-transitive (unknown) dependency
