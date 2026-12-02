@@ -260,3 +260,5 @@ data/processed/*.csv
 
 # Optional: ignore large HTML maps if desired
 # outputs/figures/*.html
+eval/targets/
+eval/*.sqlite

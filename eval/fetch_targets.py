@@ -56,8 +56,8 @@ def main() -> None:
                         shutil.copy2(pkg_lock, out_lock)
                         print(f"  saved {out_lock.name} (commit {commit[:8]})")
                         continue
-                except Exception:
-                    pass
+                except (OSError, json.JSONDecodeError) as exc:
+                    print(f'  package-lock.json unreadable ({exc}), using Syft')
 
             sbom = run([
                 "docker", "run", "--rm", "-v", f"{repo_dir}:/src:ro",
