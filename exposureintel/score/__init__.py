@@ -7,6 +7,7 @@ from .engine import (
     ScoringPolicy,
     score_findings,
 )
+from .upgrade import Upgrade, plan_upgrades
 
 __all__ = [
     "DEFAULT_POLICY",
@@ -14,7 +15,9 @@ __all__ = [
     "TIER_LABELS",
     "Finding",
     "ScoringPolicy",
+    "Upgrade",
     "best_cvss",
+    "plan_upgrades",
     "score_findings",
     "v3_base_score",
 ]

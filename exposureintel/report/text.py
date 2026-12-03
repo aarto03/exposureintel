@@ -2,7 +2,7 @@
 
 from collections.abc import Sequence
 
-from exposureintel.score import TIER_LABELS, TIERS, Finding
+from exposureintel.score import TIER_LABELS, TIERS, Finding, Upgrade
 
 HEADERS = ("Tier", "Package", "Version", "Advisory", "CVSS", "EPSS", "KEV", "Fix", "Dep")
 MAX_WIDTHS = {"Package": 28, "Version": 14, "Advisory": 22, "Fix": 14}
@@ -79,3 +79,35 @@ def render_explain(findings: Sequence[Finding]) -> str:
             head += f"  {_clip(f.vuln.summary, 70)}"
         blocks.append("\n".join([head, *(f"    - {reason}" for reason in f.reasons)]))
     return "\n\n".join(blocks)
+
+
+def render_upgrades(upgrades: Sequence[Upgrade]) -> str:
+    """One line per package: what to upgrade to and what that fixes."""
+    headers = ("Tier", "Package", "Installed", "Upgrade to", "Fixes", "Notes")
+    rows = []
+    for u in upgrades:
+        notes = []
+        if u.major_bump:
+            notes.append("major version bump")
+        if u.prerelease_only:
+            notes.append("pre-release only")
+        if u.unfixed:
+            notes.append(f"{u.unfixed} finding(s) have no fix")
+        rows.append(
+            (
+                u.worst_tier,
+                _clip(u.component.name, MAX_WIDTHS["Package"]),
+                _clip(u.component.version, MAX_WIDTHS["Version"]),
+                _clip(u.target or "none", MAX_WIDTHS["Fix"]),
+                str(u.resolves),
+                "; ".join(notes),
+            )
+        )
+    widths = [max(len(h), *(len(r[i]) for r in rows)) for i, h in enumerate(headers)]
+
+    def line(cells: Sequence[str]) -> str:
+        return "  ".join(cell.ljust(widths[i]) for i, cell in enumerate(cells)).rstrip()
+
+    out = [line(headers), line(["-" * w for w in widths])]
+    out.extend(line(r) for r in rows)
+    return "\n".join(out)
